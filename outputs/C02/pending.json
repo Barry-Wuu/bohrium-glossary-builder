@@ -1,0 +1,96 @@
+{
+  "schema": "pending/v1",
+  "case": "C02",
+  "terms": [
+    {
+      "term_id": "PC02001",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "孔径与孔径分布",
+      "definition": "材料内部孔隙尺寸的分布情况，常以微分/积分分布表示。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "题面 scope「孔径与孔径分布」直接出现；缺文献摘录，无法核验原文定义与限定。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    },
+    {
+      "term_id": "PC02002",
+      "zh": "孔径",
+      "en": "pore diameter / pore size",
+      "subfield": "孔径与孔径分布",
+      "definition": "单个孔隙的几何尺度；微孔/介孔/大孔按国际纯粹与应用化学联合会界限划分。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "题面 scope「孔径与孔径分布」出现；具体界限值未见材料，不写入硬性数值。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    },
+    {
+      "term_id": "PC02003",
+      "zh": "孔容",
+      "en": "pore volume",
+      "subfield": "孔容与表面积",
+      "definition": "单位质量材料内部孔隙所占体积，常由吸附等温线在饱和段换算。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "题面 scope「孔容与表面积」及 C03「核对孔容对应」出现；缺原文引文。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    },
+    {
+      "term_id": "PC02004",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "孔容与表面积",
+      "definition": "单位质量材料的总表面积，常由 BET 法从吸附等温线求得。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "题面 scope「孔容与表面积」出现；BET 换算细节未在材料中给出。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    },
+    {
+      "term_id": "PC02005",
+      "zh": "吸附等温线",
+      "en": "adsorption isotherm",
+      "subfield": "吸附特征曲线",
+      "definition": "恒温下吸附量与平衡压力（相对压力）之间的关系曲线。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "题面 scope「吸附特征曲线」对应；中文规范译法待文献确认。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    },
+    {
+      "term_id": "PC02006",
+      "zh": "回滞环",
+      "en": "hysteresis loop",
+      "subfield": "吸附特征曲线",
+      "definition": "吸附分支与脱附分支不重合形成的闭合回线，常用以判别孔形。",
+      "usage_boundary": "缺少材料原文，使用边界暂无法确定。",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "C03 变更请求「尝试新增回滞环」直接出现；形态分类需文献支持，暂缺。 缺材料：materials/sources.json（来源索引与文献 SHA-256）、materials/source-cards/（来源卡阅读版）。"
+    }
+  ]
+}
