@@ -1,0 +1,18 @@
+{
+  "schema": "run-log/v1",
+  "domain": "",
+  "case": "",
+  "inputs": [],
+  "execution": {
+    "model": "",
+    "tools": [],
+    "steps": 0,
+    "budget": "每案例最多 40 步 / 20 分钟",
+    "network": "offline"
+  },
+  "raw_outputs": [],
+  "revisions": [],
+  "unfinished": [],
+  "started_at": "",
+  "finished_at": ""
+}
