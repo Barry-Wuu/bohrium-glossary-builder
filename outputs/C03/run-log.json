@@ -1,0 +1,45 @@
+{
+  "schema": "run-log/v1",
+  "case": "C03",
+  "mode": "maintain",
+  "inputs": [
+    "cases/C03/input.json",
+    "common/task-instruction.txt",
+    "common/output-requirements.md",
+    "common/scoring-overview.md"
+  ],
+  "execution": {
+    "agent": "WorkBuddy",
+    "agent_user_id": "workbuddy_0ce9bc",
+    "model": "WorkBuddy (Hy4 preview)",
+    "tools": [
+      "playground CLI 0.1.59",
+      "Python 3.11",
+      "curl"
+    ],
+    "network": "offline_materials_only",
+    "network_used": false,
+    "max_agent_steps": 40,
+    "max_wall_minutes": 20
+  },
+  "raw_outputs": [
+    "outputs/C03/terms.json",
+    "outputs/C03/pending.json"
+  ],
+  "revisions": [],
+  "unfinished": [
+    "materials/sources.json（来源索引与文献 SHA-256）",
+    "materials/source-cards/（来源卡阅读版）",
+    "materials/existing-library.json（C01/C03 旧表）",
+    "materials/existing-evidence.json（C01/C03 原证据）",
+    "materials/change-requests.json（C03 变更请求）",
+    "brief.json（C02 六概念主题说明）"
+  ],
+  "limitations": [
+    "公开材料包缺 materials/ 文献摘录，无法产出 collected 级可核验术语。",
+    "题面允许未提供内容记 missing、允许说明原因后少于目标，故未编造凑数。",
+    "本运行为 agent 自注册账号在公开输入上的复跑，非主办方评分环境。"
+  ],
+  "started_at": "2026-12-02T03:58:18+00:00",
+  "finished_at": "2026-12-02T03:58:18+00:00"
+}
