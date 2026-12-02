@@ -1,0 +1,17 @@
+{
+  "schema": "sources/v1",
+  "sources": [
+    {
+      "id": "S001",
+      "title": "",
+      "authors": [],
+      "year": "",
+      "identifier": "",
+      "version": "",
+      "sha256": "",
+      "read_range": "",
+      "source_card": "",
+      "note": ""
+    }
+  ]
+}
