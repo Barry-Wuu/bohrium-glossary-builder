@@ -1,0 +1,24 @@
+{
+  "schema": "terms/v1",
+  "domain": "",
+  "case": "",
+  "terms": [
+    {
+      "id": "T0001",
+      "zh": "",
+      "en": "",
+      "subdomain": "",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": {
+        "zh": [],
+        "en": []
+      },
+      "evidence_ids": [
+        "E0001"
+      ],
+      "status": "pending",
+      "note": ""
+    }
+  ]
+}
