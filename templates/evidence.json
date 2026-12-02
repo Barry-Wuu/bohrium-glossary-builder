@@ -1,0 +1,16 @@
+{
+  "schema": "evidence/v1",
+  "evidence": [
+    {
+      "id": "E0001",
+      "source_id": "S001",
+      "quote": "",
+      "locator": "",
+      "read_range": "",
+      "term_ids": [
+        "T0001"
+      ],
+      "availability": "unread"
+    }
+  ]
+}
