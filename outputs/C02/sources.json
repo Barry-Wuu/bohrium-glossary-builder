@@ -1,0 +1,17 @@
+{
+  "schema": "sources/v1",
+  "case": "C02",
+  "sources": [
+    {
+      "source_id": "S-MISSING-001",
+      "work_id": null,
+      "title": "主办方材料包 materials/（文献来源索引与来源卡）",
+      "language": "zh+en",
+      "link": null,
+      "read_range": "unavailable",
+      "availability": "missing",
+      "excerpts": [],
+      "note": "公开数据集 paper2arm-task-challenge-4ca18f1d-03d28a89@1 仅含 cases/C0X/input.json 与 common/ 三个文件；题面所述 5 篇中文、3 篇英文文献及同论文入口的短摘录只在评分环境提供，未随公开包分发。"
+    }
+  ]
+}
