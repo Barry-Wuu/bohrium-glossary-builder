@@ -1,0 +1,9 @@
+{
+  "schema": "terms/v1",
+  "library_version": "C03-v0.1-draft",
+  "case": "C03",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "note": "公开材料包未提供 materials/ 文献摘录，候选概念一律进入 pending.json；本表 collected 为空，符合‘不得编造、未提供记 missing’的题面规则。",
+  "terms": []
+}
