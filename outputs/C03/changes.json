@@ -1,0 +1,66 @@
+{
+  "schema": "changes/v1",
+  "case": "C03",
+  "changes": [
+    {
+      "change_id": "CH001",
+      "request": "核对孔容对应",
+      "detail": "pore volume 中英对应与旧表一致性",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    },
+    {
+      "change_id": "CH002",
+      "request": "合并重复词形",
+      "detail": "同一概念不同写法的归并",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    },
+    {
+      "change_id": "CH003",
+      "request": "处理同一论文的不同入口",
+      "detail": "同论文多 source_id 去重",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    },
+    {
+      "change_id": "CH004",
+      "request": "核对孔宽边界",
+      "detail": "pore width 与 micropore/mesopore 界限",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    },
+    {
+      "change_id": "CH005",
+      "request": "尝试新增回滞环",
+      "detail": "hysteresis loop 新增候选",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    },
+    {
+      "change_id": "CH006",
+      "request": "说明未取得全文的影响",
+      "detail": "全文未获取对核验范围的限制",
+      "before": null,
+      "after": null,
+      "status": "blocked",
+      "status_reason": "旧表 existing-library.json 与原证据 existing-evidence.json 未提供，无法执行前后比对；不臆造引文或静默删除条目。",
+      "evidence_ids": []
+    }
+  ]
+}
